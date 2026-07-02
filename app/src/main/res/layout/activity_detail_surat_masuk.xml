@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="0dp"
+        app:cardBackgroundColor="#BE185D">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="←"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:padding="4dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detail Surat Masuk"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginStart="12dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Kode Surat" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvKodeSurat" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tanggal Input" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvTanggalInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tanggal Surat" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvTanggalSurat" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nomor Surat" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvNomorSurat" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Pengirim" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvPengirim" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Perihal" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvPerihal" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ditujukan" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvDitujukan" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#111111" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Lampiran File" android:textStyle="bold" android:textColor="#333333"
+                android:textSize="12sp" android:layout_marginBottom="2dp"/>
+            <TextView android:id="@+id/tvNamaFile" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="14sp"
+                android:textColor="#9E9E9E" android:background="@android:color/white"
+                android:padding="10dp" android:layout_marginBottom="16dp"
+                android:text="Tidak ada lampiran"
+                android:drawableStart="@android:drawable/ic_menu_agenda"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"/>
+
+            <Button
+                android:id="@+id/btnBukaFile"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="BUKA FILE LAMPIRAN"
+                android:backgroundTint="#0277BD"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnUbah"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="UBAH DATA"
+                android:backgroundTint="#BE185D"
+                android:textColor="@android:color/white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

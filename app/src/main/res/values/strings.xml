@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARSIPin</string>
+
+    <!-- LOGIN -->
+    <string name="login_title">Login</string>
+    <string name="username_label">Nama Akun</string>
+    <string name="username_hint">Masukkan nama akun</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="password_hint">Masukkan kata sandi</string>
+    <string name="remember_password">Ingat Sandi</string>
+    <string name="login_button">Masuk</string>
+    <string name="forgot_password">Lupa kata sandi?</string>
+
+    <!-- DASHBOARD -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_message">Selamat datang, Tasya!</string>
+    <string name="surat_masuk">Surat Masuk</string>
+    <string name="surat_keluar">Surat Keluar</string>
+    <string name="jumlah_default">0</string>
+    <string name="logout">Logout</string>
+    <string name="surat_masuk_button">Surat Masuk</string>
+    <string name="surat_keluar_button">Surat Keluar</string>
+
+    <!-- FORM SURAT MASUK -->
+    <string name="form_title">FORM SURAT MASUK</string>
+    <string name="kode_surat_label">Kode Surat</string>
+    <string name="kode_surat_hint">Masukkan kode surat</string>
+    <string name="tanggal_input_label">Tanggal Input</string>
+    <string name="tanggal_input_hint">dd/mm/yyyy</string>
+    <string name="tanggal_surat_label">Tanggal Surat</string>
+    <string name="tanggal_surat_hint">dd/mm/yyyy</string>
+    <string name="nomor_surat_label">Nomor Surat</string>
+    <string name="nomor_surat_hint">Masukkan nomor surat</string>
+    <string name="pengirim_label">Pengirim</string>
+    <string name="pengirim_hint">Masukkan nama pengirim</string>
+    <string name="perihal_label">Perihal</string>
+    <string name="perihal_hint">Masukkan perihal surat</string>
+    <string name="ditujukan_label">Ditujukan</string>
+    <string name="ditujukan_hint">Masukkan tujuan surat</string>
+
+    <!-- TOMBOL -->
+    <string name="simpan_button">SIMPAN</string>
+    <string name="hapus_button">HAPUS</string>
+    <string name="ubah_button">UBAH</string>
+    <string name="bersihkan_button">BERSIHKAN</string>
+    <string name="buka_file_button">BUKA FILE</string>
+
+    <!-- TOAST SURAT MASUK -->
+    <string name="toast_simpan">Data surat masuk berhasil disimpan!</string>
+    <string name="toast_hapus">Data berhasil dihapus!</string>
+    <string name="toast_ubah">Data berhasil diubah!</string>
+    <string name="toast_bersihkan">Form dibersihkan!</string>
+    <string name="toast_buka_file">Membuka file surat...</string>
+    <string name="toast_kosong">Kode Surat dan Pengirim tidak boleh kosong!</string>
+    <string name="toast_tidak_ada_data">Tidak ada data yang dihapus!</string>
+    <string name="toast_kode_kosong">Kode Surat tidak boleh kosong!</string>
+
+    <!-- TOAST SURAT KELUAR -->
+    <string name="toast_simpan_keluar">Data surat keluar berhasil disimpan!</string>
+    <string name="toast_kosong_keluar">Nomor Urut dan Tujuan Surat tidak boleh kosong!</string>
+</resources>
